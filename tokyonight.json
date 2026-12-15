@@ -55,7 +55,8 @@
       "#ff9e64",
       "#e0af68",
       "#f7768e"
-    ]
+    ],
+    "groups": ["#7aa2f7", "#bb9af7", "#7dcfff", "#73daca", "#b4f9f8"]
   },
   "syntax": {
     "comment": "#565f89",
